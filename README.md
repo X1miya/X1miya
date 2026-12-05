@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:064E3B,70:059669,100:00FF88&height=240&section=header&text=X1miya%20%7C%20Chemistry&fontSize=52&fontAlignY=36&desc=Creator%20%C2%B7%20Developer%20%C2%B7%20Founder%20of%20X1miyaStudio&descAlignY=62&descAlign=50" width="100%" alt="X1miya header" />
 
-<a href="https://github.com/X1miya/blob/main/README_RU.md"><img src="https://img.shields.io/badge/Language-Russian-0D1117?style=flat-square&logo=googletranslate&logoColor=white" alt="Русская версия" /></a>
+<a href="https://github.com/X1miya/X1miya/blob/main/README_RU.md"><img src="https://img.shields.io/badge/Language-Russian-0D1117?style=flat-square&logo=googletranslate&logoColor=white" alt="Русская версия" /></a>
 <img src="https://img.shields.io/badge/Focus-Creative%20Development-00FF88?style=flat-square" alt="Creative development" />
 
 <br/>
@@ -21,33 +21,33 @@
 
 ## About
 
-I'm **X1miya (Chemistry)**, an independent creator and developer working across game systems, programming, visual design, and storytelling. I build interactive experiences, experiment with mechanics, and turn ideas into finished projects.
+I'm **X1miya (Chemistry)**, an independent creator and developer working across programming, game systems, visual design, and storytelling. I build interactive experiences, experiment with mechanics, and turn ideas into finished projects.
 
 I am the founder of **[X1miyaStudio](https://github.com/X1miyaStudio)**, an independent creative development studio that grew out of my Minecraft map-making work. My role spans creative direction, system architecture, development, and production.
 
-My work is not limited to one format: Minecraft maps and datapacks are a major foundation, alongside automation, bots, utilities, and original creative concepts.
+Minecraft maps and datapacks are a major foundation of my work, alongside automation, bots, utilities, and original creative concepts.
 
 ## What I work on
 
 | Area | Focus |
 | --- | --- |
-| **Game development** | Minecraft Java & Bedrock maps, datapacks, addons, gameplay systems, progression, and interactive mechanics |
+| **Game development** | Minecraft Java & Bedrock maps, datapacks, addons, gameplay systems, progression, and multiplayer mechanics |
 | **Programming** | Python, automation, bots, tooling, data-driven logic, and project infrastructure |
 | **Systems design** | Scoreboard mathematics, command architecture, NBT/data components, optimization, and multiplayer logic |
-| **Visual & experience design** | 3D in-game presentation, animation, effects, interfaces, atmosphere, and sound integration |
+| **Visual development** | 3D in-game presentation, animation, effects, interfaces, atmosphere, and sound integration |
 | **Creative work** | Worldbuilding, science-inspired concepts, narrative design, and *Science Life — Multiverse of Sciences* |
 
 ## Selected work
 
-A selection of projects and releases developed by me or published through X1miyaStudio:
+A selection of projects developed by me or published through X1miyaStudio:
 
-- **[Lactose](https://github.com/X1miyaStudio/Lactose)** — a survival gameplay system built around lactose intolerance, adaptation, and custom recipes.
+- **[Lactose](https://github.com/X1miyaStudio/Lactose)** — survival gameplay built around lactose intolerance, adaptation, and custom recipes.
 - **[Visual Drops & Cosmetics](https://github.com/X1miyaStudio/Visual-Drops-and-Cosmetics)** — 3D item displays, drop presentation, and cosmetic mechanics.
-- **[Explosion Item](https://github.com/X1miyaStudio/Explosion-Item)** — a datapack that turns dropped items into timed explosive events.
+- **[Explosion Item](https://github.com/X1miyaStudio/Explosion-Item)** — timed explosive events for dropped items.
 - **[Acid Rain](https://github.com/X1miyaStudio/Acid-Rain)** — hazardous weather, corrosion mechanics, and survival countermeasures.
 - **[Artisan's Sockets](https://github.com/X1miyaStudio/Artisans-Sockets)** — equipment socketing and gemstone-based upgrades.
 - **[QuickStack+](https://github.com/X1miyaStudio/QuickStackPlus)** — inventory organization and quick storage transfer.
-- **[Secret Hidden Buttons](https://github.com/X1miyaStudio/Secret-Hidden-Buttons)** — an adventure map built around exploration, hidden objects, and custom interactions.
+- **[Secret Hidden Buttons](https://github.com/X1miyaStudio/Secret-Hidden-Buttons)** — an adventure map built around exploration and custom interactions.
 - **[Combination](https://github.com/X1miyaStudio/combination)** — a pattern-memory puzzle experience.
 - **[Chemistry Teleport](https://github.com/X1miya/chemistry_teleport)** — a cinematic, frame-based portal effect.
 
